@@ -11,4 +11,16 @@ My daily workspace for solving LeetCode problems. Tracks consistency, optimal so
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/KankurtiMohammadZiyaouddin/LeetCode-Daily/tree/master/0001-two-sum) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/KankurtiMohammadZiyaouddin/LeetCode-Daily/tree/master/0002-add-two-numbers) |
+## Math
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/KankurtiMohammadZiyaouddin/LeetCode-Daily/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/KankurtiMohammadZiyaouddin/LeetCode-Daily/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
